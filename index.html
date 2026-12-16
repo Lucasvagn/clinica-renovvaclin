@@ -1,189 +1,302 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RenovvaClin - Dra. Bruna Lanir | Estética Avançada & Pilates</title>
-    
-    <!-- Google Fonts Premium -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- FontAwesome Ícones -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- CSS Externo -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RenovvaClin | Dra. Bruna Lanir — Estética Avançada, Fisioterapia &amp; Pilates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
 
-    <!-- NAVBAR NAVEGAÇÃO -->
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo">
-                <span class="logo-title">RenovvaClin</span>
-                <span class="logo-subtitle">PILATES • FISIOTERAPIA • ESTÉTICA AVANÇADA</span>
-            </a>
-            <ul class="nav-links">
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#quem-somos">Quem Somos</a></li>
-                <li><a href="#servicos">Serviços</a></li>
-                <li><a href="#antes-depois">Resultados</a></li>
-                <li><a href="#pilates">Pilates</a></li>
-                <li><a href="#time">Time de Elite</a></li>
-            </ul>
-            <a href="https://wa.me/5571985249114?text=Olá,%20gostaria%20de%20fazer%20uma%20avaliação." target="_blank" class="btn-primary">
-                <i class="fa-brands fa-whatsapp"></i> Fale conosco
-            </a>
-            <div class="menu-toggle" id="mobile-menu">
-                <i class="fa-solid fa-bars"></i>
-            </div>
+  <!-- Barra de navegação superior fixa -->
+  <header class="cabecalho">
+    <div class="container-navegacao">
+      <a href="#inicio" class="marca" aria-label="RenovvaClin - Página inicial">
+        <img src="assets/img/logo-renovvaclin.jpeg" alt="Logo RenovvaClin" class="logo-marca" />
+        <span class="texto-marca">
+          RenovvaClin
+          <small>Estética • Fisioterapia • Pilates</small>
+        </span>
+      </a>
+
+      <button class="botao-menu" id="botao-menu" type="button" aria-label="Abrir menu de navegação" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav class="navegacao-principal" id="navegacao-principal">
+        <a href="#procedimentos">Procedimentos</a>
+        <a href="#pilates">Pilates</a>
+        <a href="#sobre">Dra. Bruna Lanir</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="https://wa.me/5571985249114?text=Ol%C3%A1%20RenovvaClin!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="botao-menu-destaque">
+          Agendar Avaliação
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Seção principal (Hero) -->
+  <section class="secao-principal" id="inicio">
+    <div>
+      <span class="selo-destaque">✦ Estética Avançada • Fisioterapia &amp; Pilates</span>
+      <h1>Beleza natural, saúde e resultados <em>elegantes</em>.</h1>
+      <p>
+        Sob a direção técnica da <strong>Dra. Bruna Lanir</strong> (Biomédica, pós-graduanda em Estética Avançada, pós-graduada em Vigilância em Saúde e Epidemiologia e graduada em Fisioterapia), unimos protocolos estéticos, fisioterapia e <strong>Pilates de segunda a sexta, das 6h às 20h</strong>, em Nova Soure e Itapicuru.
+      </p>
+      <div class="acoes-principal">
+        <a href="https://wa.me/5571985249114?text=Ol%C3%A1%20RenovvaClin!%20Vi%20o%20site%20e%20quero%20agendar%20minha%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="botao-primario">
+          Agendar Avaliação no WhatsApp
+        </a>
+        <a href="#procedimentos" class="botao-secundario">Conhecer Serviços</a>
+      </div>
+    </div>
+
+    <div class="visual-principal">
+      <div class="moldura-imagem-principal">
+        <img src="assets/img/dra-bruna-jaleco-branco.jpeg" alt="Dra. Bruna Lanir - Biomédica na RenovvaClin" class="foco-topo" />
+      </div>
+      <div class="cartao-flutuante">
+        <div class="estrelas">★★★★★</div>
+        <p>Dra. Bruna Lanir</p>
+        <span>Estética Avançada • Nova Soure &amp; Itapicuru</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Faixa de destaques e informações rápidas -->
+  <div class="faixa-indicadores">
+    <div class="grade-indicadores">
+      <div class="item-indicador">
+        <strong>ANVISA</strong>
+        <span>Produtos certificados</span>
+      </div>
+      <div class="item-indicador">
+        <strong>Nova Soure</strong>
+        <span>&amp; Itapicuru — BA</span>
+      </div>
+      <div class="item-indicador">
+        <strong>Biomédica</strong>
+        <span>Clínica de Estética Avançada</span>
+      </div>
+      <div class="item-indicador">
+        <strong>100%</strong>
+        <span>Atendimento individualizado</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Seção de procedimentos e serviços -->
+  <section class="secao" id="procedimentos">
+    <div class="cabecalho-secao">
+      <span class="subtitulo-secao">Especialidades</span>
+      <h2>Cuidado completo para rosto, corpo e movimento</h2>
+      <p>Protocolos estéticos de alta precisão, fisioterapia e Pilates com acompanhamento próximo em cada etapa.</p>
+    </div>
+
+    <div class="grade-cartoes">
+      <article class="cartao-procedimento">
+        <div class="imagem-procedimento">
+          <img src="assets/img/foto02.jpeg" alt="Bioestimulador de colágeno e contorno facial" class="imagem-inteira" />
         </div>
-    </nav>
-
-    <!-- HÉRO / TELA PRINCIPAL (EFEITO INTERATIVO JALECO BRANCO / PRETO) -->
-    <section class="hero-section" id="inicio">
-        <div class="container hero-grid">
-            <div class="hero-text" data-aos="fade-right">
-                <span class="tag-gold"><i class="fa-solid fa-gem"></i> Estética Avançada & Saúde Integrativa</span>
-                <h1>A Excelência e o Cuidado que <span>Você Merece</span></h1>
-                <p>Sob a direção técnica da <strong>Dra. Bruna Lanir</strong>, unimos tecnologia avançada, protocolos exclusivos e atendimento humanizado em Nova Soure e Itapicuru.</p>
-                <div class="hero-btns">
-                    <a href="https://wa.me/5571985249114?text=Quero%20fazer%20uma%20avaliação%20com%20vocês" target="_blank" class="btn-hero-gold">
-                        <i class="fa-solid fa-calendar-check"></i> Fale conosco
-                    </a>
-                    <a href="#antes-depois" class="btn-hero-outline">Ver Transformações</a>
-                </div>
-            </div>
-
-            <!-- CARD DE EFEITO VISUAL DUAL-IMAGE (JALECO BRANCO / JALECO PRETO / VERDE) -->
-            <div class="hero-image-card">
-                <div class="image-toggle-wrapper">
-                    <!-- Imagem 1: Jaleco Branco -->
-                    <img src="IMG_20261018_133412.jpg" alt="Dra. Bruna Lanir - Jaleco Branco" class="hero-img img-white active">
-                    <!-- Imagem 2: Jaleco Preto -->
-                    <img src="IMG_20261018_133500.jpg" alt="Dra. Bruna Lanir - Jaleco Preto" class="hero-img img-black">
-                    <!--Harmoniza Brasil-->
-                    <img src="IMG_20261018_133354.jpg" alt="Dra. Bruna Lanir - Harmoniza Brasil" class="hero-img img-green">
-                    <div class="glow-effect"></div>
-                </div>
-                <div class="image-badge">
-                    <button id="toggle-photo-btn" class="photo-btn">
-                        <i class="fa-solid fa-wand-magic-sparkles"></i> Alternar Viso/Perfil
-                    </button>
-                    <span class="badge-text">Dra. Bruna Lanir | Biomédica</span>
-                </div>
-            </div>
+        <div class="corpo-procedimento">
+          <span class="categoria-procedimento">Estética Facial</span>
+          <h3>Bioestimulador de Colágeno</h3>
+          <p>Estímulo natural da firmeza e da qualidade da pele para um aspecto mais revitalizado e harmônico.</p>
+          <a href="https://wa.me/5571985249114?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20Bioestimulador%20de%20Col%C3%A1geno." target="_blank" rel="noopener noreferrer" class="link-procedimento">
+            <span>Agendar avaliação</span>
+            <span>→</span>
+          </a>
         </div>
-    </section>
+      </article>
 
-    <!-- QUEM SOMOS (DRA. BRUNA LANIR E PRÊMIOS) -->
-    <section class="about-section" id="quem-somos">
-        <div class="container about-grid">
-            <div class="about-images">
-                <div class="award-card">
-                    <img src="IMG_20261018_133354.jpg" alt="Dra. Bruna Lanir Recebendo Prêmio" class="award-img">
-                    <div class="award-badge">
-                        <i class="fa-solid fa-trophy"></i>
-                        <span>Melhor Esteticista de Nova Soure-BA</span>
-                    </div>
-                </div>
-            </div>
-            <div class="about-content">
-                <span class="section-subtitle">QUEM SOMOS</span>
-                <h2>Saber Cuidar é a Nossa Maior Vocação</h2>
-                <p class="bio-text">
-                    Olá! Me chamo <strong>Bruna Lanir</strong>, tenho 31 anos. Sou baiana de coração, casada, mãe de uma princesa e <strong>BIOMÉDICA</strong> apaixonada pela arte da transformação estética.
-                </p>
-                <p class="bio-text">
-                    Pós-graduanda em Estética Clínica Avançada, dedico minha vida a oferecer o mais alto nível de harmonização, rejuvenescimento e saúde integrativa. Eleita a melhor esteticista em pesquisa pública na cidade, lidero a RenovvaClin com o compromisso de trazer resultados reais e segurança em cada procedimento.
-                </p>
-                <div class="about-features">
-                    <div class="feature-item">
-                        <i class="fa-solid fa-certificate"></i>
-                        <span>Certificação em Harmonização Orafacial</span>
-                    </div>
-                    <div class="feature-item">
-                        <i class="fa-solid fa-heart-pulse"></i>
-                        <span>Atendimento Humanizado e Personalizado</span>
-                    </div>
-                </div>
-            </div>
+      <article class="cartao-procedimento">
+        <div class="imagem-procedimento">
+          <img src="assets/img/antes-depois01.jpeg" alt="Antes e depois de harmonização e rejuvenescimento facial" class="imagem-inteira" />
         </div>
-    </section>
-
-    <!-- SEÇÃO ANTES & DEPOIS (RESULTADOS REAIS) -->
-    <section class="before-after-section" id="antes-depois">
-        <div class="container">
-            <div class="section-header text-center">
-                <span class="section-subtitle">TRANSFORMAÇÕES REAIS</span>
-                <h2>Galeria de Antes & Depois</h2>
-                <p>Resultados comprovados com a assinatura Dra. Bruna Lanir</p>
-            </div>
-
-            <div class="before-after-grid">
-                <!-- CARD 1: LIPO DE PAPADA -->
-                <div class="result-card">
-                    <div class="result-img-box">
-                        <img src="IMG_20261018_133425.jpg" alt="Antes e Depois Lipo de Papada">
-                    </div>
-                    <div class="result-info">
-                        <h3>Lipo Enzimática de Papada</h3>
-                        <p>Contorno facial redefinido e eliminação da gordura submentoniana.</p>
-                        <a href="https://wa.me/5571985249114?text=Quero%20saber%20mais%20sobre%20Lipo%20de%20Papada" target="_blank" class="btn-card">Agendar Avaliação</a>
-                    </div>
-                </div>
-
-                <!-- CARD 2: REJUVENESCIMENTO & HARMONIZAÇÃO -->
-                <div class="result-card">
-                    <div class="result-img-box">
-                        <img src="IMG_20261018_133440.jpg" alt="Antes e Depois Estética Facial">
-                    </div>
-                    <div class="result-info">
-                        <h3>Harmonização & Rejuvenescimento</h3>
-                        <p>Estímulo de colágeno, firmeza da pele e harmonização das linhas de expressão.</p>
-                        <a href="https://wa.me/5571985249114?text=Quero%20saber%20mais%20sobre%20Harmonização" target="_blank" class="btn-card">Agendar Avaliação</a>
-                    </div>
-                </div>
-            </div>
+        <div class="corpo-procedimento">
+          <span class="categoria-procedimento">Rejuvenescimento</span>
+          <h3>Harmonização &amp; Cuidados com a Pele</h3>
+          <p>Protocolos voltados para viço, uniformidade, suavização de marcas de expressão e naturalidade nos traços.</p>
+          <a href="https://wa.me/5571985249114?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20Harmoniza%C3%A7%C3%A3o%20e%20Cuidados%20com%20a%20Pele." target="_blank" rel="noopener noreferrer" class="link-procedimento">
+            <span>Agendar avaliação</span>
+            <span>→</span>
+          </a>
         </div>
-    </section>
+      </article>
 
-    <!-- SEÇÃO TIME DE ELITE -->
-    <section class="team-section" id="time">
-        <div class="container">
-            <div class="section-header text-center">
-                <span class="section-subtitle">TIME DE ELITE</span>
-                <h2>Conheça as Nossas Especialistas</h2>
-                <p>Unidas por um único objetivo: Cuidar melhor da sua saúde!</p>
-            </div>
-
-            <div class="team-banner-wrapper">
-                <img src="IMG_20261018_133144.jpg" alt="Time de Elite RenovvaClin" class="team-banner-img">
-            </div>
+      <article class="cartao-procedimento">
+        <div class="imagem-procedimento">
+          <img src="assets/img/pilates01.jpeg" alt="Pilates e Fisioterapia na RenovvaClin" class="foco-centro" />
         </div>
-    </section>
-
-    <!-- FOOTER ASSINADO PELA ZÊNITE SOLUÇÕES -->
-    <footer class="footer">
-        <div class="container footer-grid">
-            <div class="footer-col">
-                <h3>RenovvaClin</h3>
-                <p>Pilates • Fisioterapia • Estética Avançada</p>
-                <p><i class="fa-solid fa-location-dot"></i> Nova Soure - BA & Itapicuru - BA</p>
-                <p><i class="fa-solid fa-phone"></i> (71) 98524-9114</p>
-            </div>
-            <div class="footer-col text-right">
-                <p class="zenite-signature">
-                    Desenvolvido com excelência por <strong>Zênite Soluções</strong>
-                </p>
-                <p class="copyright">&copy; 2026 RenovvaClin. Todos os direitos reservados.</p>
-            </div>
+        <div class="corpo-procedimento">
+          <span class="categoria-procedimento">Movimento &amp; Saúde</span>
+          <h3>Pilates &amp; Fisioterapia</h3>
+          <p>Aulas de Pilates de <strong>segunda a sexta, das 6h às 20h</strong>, para postura, mobilidade, fortalecimento e bem-estar.</p>
+          <a href="#pilates" class="link-procedimento">
+            <span>Ver horários e detalhes</span>
+            <span>→</span>
+          </a>
         </div>
-    </footer>
+      </article>
+    </div>
+  </section>
 
-    <!-- JS EXTERNO -->
-    <script src="script.js"></script>
+  <!-- Seção dedicada ao Pilates + Div do banner outdoor_2.jpeg -->
+  <section class="secao" id="pilates">
+    <div class="caixa-pilates">
+      <div class="conteudo-pilates">
+        <span class="subtitulo-secao">Pilates RenovvaClin</span>
+        <h2>Pilates de segunda a sexta, das 6h às 20h</h2>
+        <p>
+          Um espaço pensado para quem busca mais mobilidade, postura alinhada, alívio de tensões e acompanhamento atento em cada movimento — inclusive com cuidado especial para gestantes.
+        </p>
+        <div class="lista-diferenciais">
+          <div class="item-diferencial"><strong>✓ Pilates de segunda a sexta:</strong> funcionamento contínuo das 6h às 20h.</div>
+          <div class="item-diferencial"><strong>✓ Acompanhamento próximo:</strong> exercícios adaptados ao seu condicionamento, postura e objetivos.</div>
+          <div class="item-diferencial"><strong>✓ Cuidado na gestação:</strong> fortalecimento, mobilidade, postura e bem-estar com segurança.</div>
+        </div>
+        <a href="https://wa.me/5571985249114?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20hor%C3%A1rios%20e%20fazer%20uma%20aula%20experimental%20de%20Pilates%20(seg%20a%20sex%2C%206h%20%C3%A0s%2020h)." target="_blank" rel="noopener noreferrer" class="botao-primario">
+          Consultar Horários de Pilates
+        </a>
+      </div>
+
+      <div class="galeria-pilates">
+        <figure class="foto-pilates foto-principal-pilates">
+          <img src="assets/img/pilates01.jpeg" alt="Prática de Pilates em aparelho na RenovvaClin" class="foco-centro" />
+        </figure>
+        <figure class="foto-pilates">
+          <img src="assets/img/pilates03.jpeg" alt="Exercício de alongamento e controle no Pilates" class="foco-centro" />
+        </figure>
+        <figure class="foto-pilates">
+          <img src="assets/img/pilates02.jpeg" alt="Pilates e cuidado corporal na gestação" class="foco-centro" />
+        </figure>
+      </div>
+
+      <!-- Div do banner de Pilates personalizado / aula experimental -->
+      <div class="container-banner-pilates" id="banner-pilates">
+        <img src="assets/img/outdoor.jpeg" alt="Banner RenovvaClin: Transforme seu corpo com Pilates personalizado e agende sua aula experimental gratuita" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção institucional sobre a Dra. Bruna Lanir -->
+  <section class="secao" id="sobre">
+    <div class="caixa-sobre">
+      <div class="imagem-sobre">
+        <img src="assets/img/dra-bruna-jaleco-branco.jpeg" alt="Dra. Bruna Lanir - Biomédica e Diretora Técnica da RenovvaClin" class="foco-topo" />
+      </div>
+      <div class="conteudo-sobre">
+        <span class="subtitulo-secao">Quem Somos</span>
+        <h2>Saber cuidar é a nossa maior vocação</h2>
+        <p>
+          À frente da <strong>RenovvaClin</strong> está a <strong>Dra. Bruna Lanir</strong>, biomédica, pós-graduanda em Estética Avançada, pós-graduada em Vigilância em Saúde e Epidemiologia e graduada em Fisioterapia, comprometida com ética, segurança técnica e naturalidade.
+        </p>
+        <div class="lista-diferenciais">
+          <div class="item-diferencial"><strong>✓ Formação multidisciplinar em saúde:</strong> avaliação criteriosa antes de indicar qualquer protocolo.</div>
+          <div class="item-diferencial"><strong>✓ Resultados naturais:</strong> valorização dos seus traços sem exageros artificiais.</div>
+          <div class="item-diferencial"><strong>✓ Presença em duas cidades:</strong> atendimento dedicado em Nova Soure e Itapicuru, na Bahia.</div>
+        </div>
+        <a href="https://wa.me/5571985249114?text=Ol%C3%A1!%20Gostaria%20de%20marcar%20minha%20avalia%C3%A7%C3%A3o%20com%20a%20Dra.%20Bruna%20Lanir." target="_blank" rel="noopener noreferrer" class="botao-primario">
+          Reservar Minha Avaliação
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção de resultados (Antes e Depois) -->
+  <section class="secao" id="resultados">
+    <div class="cabecalho-secao">
+      <span class="subtitulo-secao">Resultados Reais</span>
+      <h2>Transformações que respeitam a sua identidade</h2>
+      <p>Registros de evolução estética com foco em naturalidade, harmonia e cuidado técnico.</p>
+    </div>
+
+    <div class="grade-resultados">
+      <article class="cartao-resultado">
+        <div class="imagem-resultado">
+          <img src="assets/img/foto03.jpeg" alt="Antes e depois de Endolift" class="imagem-inteira" />
+        </div>
+        <div class="corpo-resultado">
+          <h3>Endolift</h3>
+          <p>Definição do contorno e firmeza da pele com resultado natural.</p>
+        </div>
+      </article>
+
+      <article class="cartao-resultado">
+        <div class="imagem-resultado">
+          <img src="assets/img/foto04.jpeg" alt="Antes e depois de Toxina Botulínica" class="imagem-inteira" />
+        </div>
+        <div class="corpo-resultado">
+          <h3>Toxina Botulínica (Botox)</h3>
+          <p>Suaviza marcas de expressão sem perder a naturalidade.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Seção de perguntas frequentes -->
+  <section class="secao" id="duvidas">
+    <div class="cabecalho-secao">
+      <span class="subtitulo-secao">Dúvidas Frequentes</span>
+      <h2>Tire suas dúvidas antes de agendar</h2>
+    </div>
+
+    <div class="lista-duvidas">
+      <details class="item-duvida">
+        <summary>Qual o horário de funcionamento do Pilates?</summary>
+        <p>As aulas de Pilates acontecem de <strong>segunda a sexta-feira, das 6h às 20h</strong>. Fale com a equipe no WhatsApp para verificar disponibilidade de horários e turmas.</p>
+      </details>
+
+      <details class="item-duvida">
+        <summary>Em quais cidades a RenovvaClin atende?</summary>
+        <p>A RenovvaClin atende em <strong>Nova Soure - BA</strong> e <strong>Itapicuru - BA</strong>. Você pode agendar sua avaliação diretamente pelo WhatsApp (71) 98524-9114.</p>
+      </details>
+
+      <details class="item-duvida">
+        <summary>Como funciona a primeira avaliação estética?</summary>
+        <p>Realizamos uma conversa e análise individual das suas queixas e objetivos para indicar o protocolo mais seguro e adequado para você.</p>
+      </details>
+
+      <details class="item-duvida">
+        <summary>Posso tirar dúvidas e agendar direto pelo WhatsApp?</summary>
+        <p>Sim! Clique em qualquer botão ou no ícone flutuante do WhatsApp para falar diretamente com a equipe e agendar sua avaliação ou aula experimental.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Chamada final para ação -->
+  <section class="secao secao-cta-final">
+    <div class="caixa-cta-final">
+      <h2>Pronta para cuidar de você com segurança?</h2>
+      <p>Fale agora com a RenovvaClin pelo WhatsApp para agendar sua avaliação estética ou consultar horários do Pilates (segunda a sexta, das 6h às 20h).</p>
+      <a href="https://wa.me/5571985249114?text=Ol%C3%A1%20RenovvaClin!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20ou%20consultar%20hor%C3%A1rios." target="_blank" rel="noopener noreferrer" class="botao-primario">
+        Agendar Pelo WhatsApp Agora
+      </a>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <p><strong>RenovvaClin</strong> • Dra. Bruna Lanir • Nova Soure - BA &amp; Itapicuru - BA</p>
+    <p>Pilates: Segunda a Sexta, das 6h às 20h • WhatsApp: (71) 98524-9114</p>
+    <p class="credito-rodape">Desenvolvido por <strong>Zênite Soluções</strong></p>
+  </footer>
+
+  <!-- Botão flutuante redondo do WhatsApp -->
+  <a href="https://wa.me/5571985249114?text=Ol%C3%A1%20RenovvaClin!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o."
+     target="_blank"
+     rel="noopener noreferrer"
+     class="whatsapp-flutuante"
+     aria-label="Falar com a RenovvaClin no WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path d="M16 3C8.82 3 3 8.82 3 16c0 2.54.73 5.02 2.11 7.14L3.77 28.23l5.26-1.31A12.92 12.92 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm0 23.82c-2.16 0-4.26-.58-6.1-1.67l-.44-.26-3.12.78.83-3.04-.29-.46A10.76 10.76 0 0 1 5.18 16c0-5.97 4.85-10.82 10.82-10.82 5.97 0 10.82 4.85 10.82 10.82 0 5.97-4.85 10.82-10.82 10.82zm5.93-8.1c-.33-.16-1.93-.95-2.23-1.06-.3-.11-.52-.16-.74.16-.22.33-.85 1.06-1.04 1.28-.19.22-.38.24-.71.08-.33-.16-1.38-.51-2.63-1.62-.97-.87-1.63-1.94-1.82-2.27-.19-.33-.02-.5.14-.67.15-.15.33-.38.49-.57.16-.19.22-.33.33-.55.11-.22.05-.41-.03-.57-.08-.16-.74-1.78-1.01-2.44-.27-.64-.54-.55-.74-.56h-.63c-.22 0-.57.08-.87.41-.3.33-1.14 1.12-1.14 2.73s1.17 3.16 1.33 3.38c.16.22 2.3 3.51 5.57 4.92.78.34 1.39.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.93-.79 2.2-1.55.27-.76.27-1.42.19-1.55-.08-.13-.3-.22-.63-.38z"/>
+    </svg>
+  </a>
+
+  <script src="assets/js/script.js"></script>
 </body>
 </html>
